@@ -1,0 +1,47 @@
+@use "../../../../scss/abstract/typography" as ty;
+@use "../../../../scss/abstract/variables" as v;
+@use "../../../../scss/abstract/mixins" as m;
+
+.trailer-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100vw;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: v.$z-modal;
+
+  &__content {
+    position: relative;
+    width: 85%;
+    height: 85%;
+  }
+
+  &__close {
+    position: absolute;
+    top: 0;
+    right: -72px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: v.$color-white;
+    color: v.$color-black;
+    z-index: v.$z-modal-content;
+    @include m.laptop {
+      right: 5px;
+      width: 32px;
+      height: 32px;
+    }
+
+    &:hover,
+    &:focus-visible {
+      outline: none;
+      box-shadow: none;
+      color: v.$color-black-40;
+    }
+  }
+}

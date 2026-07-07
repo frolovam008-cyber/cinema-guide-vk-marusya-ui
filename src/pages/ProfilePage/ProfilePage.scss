@@ -1,0 +1,19 @@
+@use "../../scss/abstract/variables" as v;
+@use "../../scss/abstract/mixins" as m;
+@use "../../scss/abstract/typography" as ty;
+
+.profile {
+  min-height: 100%;
+  flex-grow: 1;
+  color: v.$color-white;
+  background: transparent;
+  &__title {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 64px;
+    @include ty.text-48-bold;
+    @include m.tablet {
+      @include ty.text-24-bold;
+    }
+  }
+}

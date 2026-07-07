@@ -1,0 +1,76 @@
+@use "../../../../scss/abstract/variables" as v;
+@use "../../../../scss/abstract/mixins" as m;
+@use "../../../../scss/abstract/typography" as ty;
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+  padding: 24px 0;
+  @include m.desktop {
+    gap: 25px;
+  }
+  @include m.laptop {
+    justify-content: unset;
+    gap: 0;
+    padding: 10px;
+  }
+  @include m.mobile {
+  }
+
+  &__link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: v.$color-white;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 100%;
+      height: 1.5px;
+      background-color: v.$color-nav-underline;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    &:focus::after,
+    &:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    &.active::after {
+      transform: scaleX(1);
+    }
+
+    &:hover,
+    &:focus-visible {
+      outline: none;
+      box-shadow: none;
+      color: v.$color-white-shadow-50;
+    }
+  }
+  &__main {
+    display: block;
+    @include ty.text-24-regular;
+    @include m.laptop {
+      display: none;
+    }
+  }
+  &__genres-icon {
+    display: none;
+    @include m.laptop {
+      display: block;
+    }
+  }
+  &__genres {
+    display: block;
+    @include ty.text-24-regular;
+    @include m.laptop {
+      display: none;
+    }
+  }
+}

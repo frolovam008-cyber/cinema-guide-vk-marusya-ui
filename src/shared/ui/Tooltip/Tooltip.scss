@@ -1,0 +1,76 @@
+@use "../../../scss//abstract/variables" as v;
+@use "../../../scss/abstract/typography" as ty;
+.tooltip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(0, 0);
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+
+  &-text {
+    background-color: v.$color-error;
+    color: v.$color-white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  &-arrow {
+    width: 0;
+    height: 0;
+    border-style: solid;
+  }
+
+  &.tooltip-right {
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%) translateX(8px);
+    & .tooltip-arrow {
+      border-width: 6px 0 6px 6px;
+      border-color: transparent transparent transparent v.$color-error;
+    }
+  }
+
+  &.tooltip-top {
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-8px);
+    & .tooltip-arrow {
+      border-width: 6px 6px 0 6px;
+      border-color: v.$color-error tansparent transparent transparent;
+    }
+  }
+
+  &.tooltip-bottom {
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(8px);
+    & .tooltip-arrow {
+      border-width: 0;
+      border-color: transparent transparent v.$color-error transparent;
+    }
+  }
+
+  &.active {
+    opacity: 1;
+    &.tooltip-right {
+      transform: translateY(-50%) translateX(0);
+    }
+    &.tooltip-top {
+      transform: translateX(-50%) translateY(0);
+    }
+    &.tooltip-bottom {
+      transform: translateX(-50%) translateY(0);
+    }
+  }
+
+  &.inactive {
+    opacity: 0;
+  }
+}

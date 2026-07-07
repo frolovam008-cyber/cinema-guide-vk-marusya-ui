@@ -1,0 +1,103 @@
+@use "../../scss/abstract/variables" as v;
+@use "../../scss/abstract/mixins" as m;
+@use "../../scss/abstract/typography" as ty;
+
+.top-ten {
+  width: 100%;
+  min-height: 472px;
+  display: flex;
+  flex-direction: column;
+
+  &__title {
+    margin: 0 0 24px;
+    @include ty.text-40-bold;
+    color: v.$color-white;
+  }
+
+  .swiper {
+    @include m.desktop {
+      width: 100%;
+      padding: 32px 16px;
+      background: transparent;
+      --swiper-navigation-color: v.$color-white;
+      --swiper-pagination-color: v.$color-white;
+      --swiper-pagination-bullet-inactive-color: rgba(255, 255, 255, 0.4);
+      --swiper-pagination-bullet-inactive-opacity: 1;
+
+      .swiper-wrapper {
+        background: transparent;
+      }
+
+      .swiper-slide {
+        background: transparent;
+        width: 224px;
+        display: flex;
+        justify-content: center;
+      }
+    }
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    @include m.desktop {
+      flex-wrap: nowrap;
+      overflow: visible;
+      gap: 24px;
+      width: 100%;
+    }
+  }
+
+  &__card {
+    display: block;
+    width: 224px;
+    height: 336px;
+    position: relative;
+    border: none;
+    background: none;
+    padding: 0;
+    border-radius: 16px;
+    box-shadow: 0px 0px 80px 0px #ffffff54;
+    cursor: pointer;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+
+    &:hover,
+    &:focus {
+      transform: scale(1.1);
+      box-shadow: 0px 0px 100px 0px #ffffff80;
+    }
+
+    &::before {
+      content: attr(data-index);
+      position: absolute;
+      top: -12px;
+      left: -12px;
+      width: 62px;
+      height: 48px;
+      border-radius: 50px;
+      background-color: v.$color-white;
+      color: v.$color-number;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: v.$z-raised;
+      @include ty.text-24-bold;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+  }
+}

@@ -1,0 +1,52 @@
+@use "../../../scss/abstract/variables" as v;
+@use "../../../scss/abstract/mixins" as m;
+@use "../../../scss/abstract/typography" as ty;
+
+.settings {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 64px;
+
+  &__list {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+  &__initials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    color: v.$color-white;
+    background-color: v.$color-white-shadow-50;
+    border-radius: 50%;
+    @include ty.text-24-bold;
+  }
+  &__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+  }
+  &__label {
+    @include ty.text-18-regular;
+  }
+  &__field {
+    @include ty.text-24-bold;
+  }
+  &__unauthorized {
+    @include ty.text-24-bold;
+  }
+}

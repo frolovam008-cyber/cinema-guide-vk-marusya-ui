@@ -1,0 +1,64 @@
+@use "../../scss/abstract/variables" as v;
+
+@mixin text-24-regular {
+  font-family: v.$font-main;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+@mixin text-18-regular {
+  font-family: v.$font-main;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+@mixin text-14-regular {
+  font-family: v.$font-main;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+@mixin text-12-regular {
+  font-family: v.$font-main;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+@mixin text-48-bold {
+  font-family: v.$font-main;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+@mixin text-40-bold {
+  font-family: v.$font-main;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+}
+
+@mixin text-24-bold {
+  font-family: v.$font-main;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+@mixin text-18-bold {
+  font-family: v.$font-main;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+@mixin text-12-bold {
+  font-family: v.$font-main;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+}

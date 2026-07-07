@@ -1,0 +1,120 @@
+@use "../../scss/abstract/variables" as v;
+@use "../../scss/abstract/typography" as ty;
+@use "../../scss/abstract/mixins" as m;
+
+.genres {
+  width: 100%;
+  &__title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 64px;
+    color: v.$color-white;
+    @include ty.text-48-bold;
+    @include m.desktop {
+      margin-bottom: 40px;
+    }
+    @include m.tablet {
+      @include ty.text-24-bold;
+      padding-left: 10px;
+    }
+  }
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(220px, 290px));
+    gap: 38px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    @include m.desktop {
+      grid-template-columns: repeat(3, minmax(220px, 335px));
+      gap: 24px;
+    }
+
+    @include m.laptop {
+      grid-template-columns: repeat(2, minmax(220px, 335px));
+      gap: 30px;
+      justify-content: center;
+    }
+
+    @include m.tablet {
+      gap: 24px;
+    }
+    @include m.tablet {
+      padding: 0 10px;
+    }
+
+    @media (max-width: 650px) {
+      grid-template-columns: 1fr;
+    }
+
+    &__item {
+      flex: 0 0 290px; // фиксированная ширина каждой карточки
+      @include m.desktop {
+        flex: none;
+      }
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    max-width: 290px;
+
+    min-height: 304px;
+    border-radius: 24px;
+
+    background: var(--background-black, #0a0b0b);
+    border: 1px solid #ffffff40;
+    box-shadow: 0px 0px 80px 0px #ffffff54;
+
+    text-decoration: none;
+    color: v.$color-white;
+
+    &:hover {
+      transform: scale(1.1);
+      transition: transform 0.3s ease;
+    }
+    @include m.laptop {
+      max-width: 600px;
+    }
+  }
+
+  &__card-link {
+    display: block;
+    width: 100%;
+  }
+
+  &__card-top {
+    width: 100%;
+    height: 100%;
+    max-height: 220px;
+  }
+
+  &__card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 22px 0 30px 0;
+  }
+
+  &__card-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px 24px 0 0; // скругление только сверху, если нужно
+    object-fit: cover;
+  }
+
+  &__card-title {
+    color: v.$color-white;
+    @include ty.text-24-bold;
+  }
+}

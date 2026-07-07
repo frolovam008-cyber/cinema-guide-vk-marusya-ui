@@ -1,0 +1,57 @@
+@use "../../../../scss/abstract/variables" as v;
+@use "../../../../scss/abstract/typography" as ty;
+@use "../../../../scss/abstract/mixins" as m;
+
+.socials {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 24px;
+
+  &__item {
+    display: flex;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    @include m.mobile {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border: 1px solid v.$color-white;
+    border-radius: 8px;
+    background-color: transparent;
+    transition:
+      background-color 0.3s,
+      transform 0.2s;
+
+    &:hover,
+    &:focus {
+      background-color: v.$color-white;
+      color: v.$color-white-shadow-50;
+      transform: scale(1.1);
+      outline: none;
+    }
+  }
+
+  &__icon {
+    color: v.$color-white;
+    transition: color 0.3s;
+
+    .socials__link:hover &,
+    .socials__link:focus & {
+      color: v.$color-btn-secondary;
+    }
+    @include m.mobile {
+      scale: 0.7;
+    }
+  }
+}

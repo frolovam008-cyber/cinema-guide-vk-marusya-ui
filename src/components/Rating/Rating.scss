@@ -1,0 +1,63 @@
+@use "../../scss/abstract/variables" as v;
+@use "../../scss/abstract/typography" as ty;
+
+.rating {
+  --star-size: #{v.$rating-star-size-lg}; // правильно подставляем значение
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: v.$color-white;
+  transition: background-color 0.3s ease;
+
+  @include ty.text-18-bold;
+
+  &__star {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    line-height: 1;
+
+    svg {
+      display: block;
+      width: var(--star-size);
+      height: var(--star-size);
+    }
+  }
+
+  &__value {
+    line-height: 1;
+  }
+
+  &--red {
+    background-color: v.$color-raiting-red;
+  }
+  &--gray {
+    background-color: v.$color-raiting-gray;
+  }
+  &--green {
+    background-color: v.$color-raiting-green;
+  }
+  &--gold {
+    background-color: v.$color-raiting-gold;
+  }
+
+  /* маленький вариант */
+  &--small {
+    @include ty.text-12-bold;
+    --star-size: #{v.$rating-star-size-sm};
+  }
+
+  /* адаптив */
+  @media (max-width: v.$vp-tablet) {
+    --star-size: #{v.$rating-star-size-md};
+  }
+
+  @media (max-width: v.$vp-mobile) {
+    --star-size: #{v.$rating-star-size-sm};
+  }
+}

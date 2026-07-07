@@ -1,0 +1,59 @@
+@use "../../../scss/abstract/variables" as v;
+@use "../../../scss/abstract/typography" as ty;
+@use "../../../scss/abstract/mixins" as m;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 80px;
+  margin-bottom: 32px;
+  width: 100%;
+  @include m.desktop {
+    gap: 30px;
+  }
+  @include m.laptop {
+    gap: 15px;
+  }
+  @include m.tablet {
+    gap: 0;
+  }
+  @include m.mobile {
+    margin-bottom: 0;
+  }
+  &__right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 80px;
+    width: 100%;
+    @include m.desktop {
+      gap: 30px;
+    }
+    @include m.laptop {
+      width: unset;
+      margin-left: auto;
+      gap: 0;
+    }
+    @include m.tablet {
+      // gap: 0;
+    }
+  }
+  &__center {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    width: 100%;
+    @include m.desktop {
+      gap: 25px;
+    }
+    @include m.laptop {
+      justify-content: unset;
+      gap: 0;
+    }
+    @include m.mobile {
+      // gap: 0;
+    }
+  }
+}

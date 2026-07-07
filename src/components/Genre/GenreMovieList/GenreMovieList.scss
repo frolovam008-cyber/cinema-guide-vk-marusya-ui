@@ -1,0 +1,130 @@
+@use "../../../scss/abstract/variables" as v;
+@use "../../../scss/abstract/mixins" as m;
+@use "../../../scss/abstract/typography" as ty;
+
+.genre-movies {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 160px;
+
+  &__title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+    margin: 0;
+    padding: 0;
+    color: v.$color-white;
+    margin-bottom: 64px;
+    @include ty.text-48-bold;
+    @include m.tablet {
+      margin-bottom: 40px;
+    }
+  }
+
+  &__title-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: v.$color-white;
+    transition: color 0.3s ease;
+
+    svg {
+      width: 40px;
+      height: 40px;
+    }
+
+    &:hover svg {
+      color: v.$color-btn-active;
+      animation: pulse 0.6s ease-in-out;
+      animation-iteration-count: infinite;
+    }
+
+    @media (max-width: 768px) {
+      svg {
+        width: 32px;
+        height: 32px;
+      }
+    }
+  }
+
+  // Анимация пульса
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+    }
+    25% {
+      transform: scale(1.15) translateY(-2px);
+    }
+    50% {
+      transform: scale(1.1) translateY(-1px);
+    }
+    75% {
+      transform: scale(1.15) translateY(-2px);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(5, 224px);
+    gap: 64px 40px;
+    margin: 0;
+    margin-bottom: 64px;
+    padding: 0;
+    list-style: none;
+
+    @include m.desktop {
+      grid-template-columns: repeat(4, 224px);
+      gap: 54px 30px;
+    }
+
+    @include m.laptop {
+      grid-template-columns: repeat(3, 224px);
+      gap: 34px 25px;
+      justify-content: center;
+    }
+
+    @include m.tablet {
+      grid-template-columns: repeat(2, 335px);
+      gap: 20px 25px;
+    }
+    @include m.mobile {
+      padding: 0 10px;
+      grid-template-columns: 1fr;
+      gap: 24px 0;
+    }
+  }
+
+  &__list-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 336px;
+    border-radius: 16px;
+    overflow: hidden;
+    @include m.tablet {
+      height: 502px;
+    }
+  }
+
+  &__link {
+    display: block;
+    width: 100%;
+  }
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__btn-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

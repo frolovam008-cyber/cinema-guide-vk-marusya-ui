@@ -1,0 +1,15 @@
+@use "../../../scss/abstract/variables" as v;
+@use "../../../scss/abstract/mixins" as m;
+.footer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 50px 20px;
+  background-color: transparent;
+  color: v.$color-white;
+  @include m.mobile {
+    justify-content: flex-start;
+    padding: 20px 20px 32px 20px;
+  }
+}

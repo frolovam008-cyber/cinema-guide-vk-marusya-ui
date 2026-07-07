@@ -1,0 +1,70 @@
+@use "../../../scss/abstract/typography" as ty;
+
+.search-card {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+
+  &__left {
+    width: 40px;
+    height: 52px;
+  }
+
+  &__left-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  &__right-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__right-top-rating {
+    display: flex;
+    align-items: end;
+    @include ty.text-12-bold;
+  }
+
+  &__right-top-year {
+    display: flex;
+    align-items: end;
+    @include ty.text-14-regular;
+  }
+  &__right-top-genres {
+    display: flex;
+    align-items: center;
+    @include ty.text-14-regular;
+  }
+
+  &__right-top-runtime {
+    display: flex;
+    align-items: center;
+    @include ty.text-14-regular;
+  }
+
+  &__right-bottom {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  &__title {
+    margin: 0;
+    padding: 0;
+    @include ty.text-18-bold;
+  }
+}

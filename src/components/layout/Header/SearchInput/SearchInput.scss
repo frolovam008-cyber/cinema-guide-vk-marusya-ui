@@ -1,0 +1,92 @@
+@use "../../../../scss/abstract/variables" as v;
+@use "../../../../scss/abstract/mixins" as m;
+@use "../../../../scss/abstract/typography" as ty;
+
+.search-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 655.67px;
+
+  @include m.laptop {
+    width: unset;
+  }
+
+  &__input {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__input-field {
+    flex: 1;
+    padding: 8px 32px 8px 48px;
+    border-radius: 8px;
+    border: 1px solid v.$background-secondary;
+    background-color: v.$background-secondary;
+    @include ty.text-18-regular;
+    @include m.laptop {
+      display: none;
+    }
+  }
+
+  &__input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  &__input-clear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    @include m.laptop {
+      display: none;
+    }
+  }
+
+  &__results {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 12px);
+    background-color: v.$background-secondary;
+    z-index: v.$z-dropdown;
+    max-height: 559px;
+    // overflow: hidden; // скрываем скролл
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    margin: 0;
+    list-style: none;
+    border-radius: 8px;
+  }
+
+  &__results-item {
+    list-style: none;
+    width: 100%;
+    min-height: 80px;
+    padding: 8px;
+  }
+
+  &__loading {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+
+    padding-left: 97px;
+
+    height: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+  }
+
+  &__loading--visible {
+    opacity: 1;
+  }
+}

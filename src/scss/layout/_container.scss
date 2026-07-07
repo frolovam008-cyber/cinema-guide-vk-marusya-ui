@@ -1,0 +1,26 @@
+@use "../abstract/mixins" as *;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 80px;
+
+  @include tablet {
+    padding: 0 40px;
+  }
+
+  @include mobile {
+    padding: 0 10px;
+  }
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  flex: 1 0 auto;
+}
