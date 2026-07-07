@@ -2,9 +2,9 @@ import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../../store/store";
-import { fetchMovieById } from "../../feachers/movies/moviesThunk";
+import { fetchMovieById } from "../../features/movies/moviesThunk";
 import { MovieCard } from "../../components/Card/MovieCard/MovieCard";
-import { resetCurrentMovie } from "../../feachers/movies/moviesSlice";
+import { resetCurrentMovie } from "../../features/movies/moviesSlice";
 import "../../components/Card/MovieCard/MovieCard.scss";
 
 const Movie: React.FC = () => {

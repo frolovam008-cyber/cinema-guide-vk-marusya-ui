@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useDispatch } from "react-redux";
 import type { AppDispatch } from "../../store/store";
-import { fetchFavorites } from "../../feachers/favorites/favoritesTunk";
+import { fetchFavorites } from "../../features/favorites/favoritesTunk";
 import { UserSettings } from "./UserSettings/UserSettings";
 import { FavoritesList } from "../Favorites/FavoritesList";
 import { HeartIcon, UserIcon } from "../../shared/ui/icons";

@@ -14,7 +14,7 @@ import { HeaderSearch } from "./HeaderSearch/HeaderSearch";
 import {
   openAuthModal,
   closeAuthModal,
-} from "../../../feachers/auth/authSlice";
+} from "../../../features/auth/authSlice";
 
 export const Header: React.FC = () => {
   const navigate = useNavigate();

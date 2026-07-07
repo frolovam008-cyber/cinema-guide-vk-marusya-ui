@@ -10,10 +10,10 @@ import type { RootState, AppDispatch } from "../../../store/store";
 import {
   addFavorite,
   removeFavorite,
-} from "../../../feachers/favorites/favoritesTunk";
+} from "../../../features/favorites/favoritesTunk";
 import { toast } from "react-toastify";
 import "./MovieCard.scss";
-import { openAuthModal } from "../../../feachers/auth/authSlice";
+import { openAuthModal } from "../../../features/auth/authSlice";
 import defaultImg from "../../../assets/images/default.jpg";
 
 interface MovieCardProps {

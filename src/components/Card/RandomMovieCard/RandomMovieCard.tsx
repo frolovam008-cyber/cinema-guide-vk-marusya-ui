@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../../../store/store";
-import { fetchRandomMovie } from "../../../feachers/movies/moviesThunk";
+import { fetchRandomMovie } from "../../../features/movies/moviesThunk";
 import { useNavigate } from "react-router-dom";
 import { Button } from "../../../shared/ui/Button/Button";
 import { FavoriteButton } from "../../../shared/ui/Button/FavoriteButton/FavoriteButton";
@@ -12,10 +12,10 @@ import Rating from "../../Rating/Rating";
 import {
   addFavorite,
   removeFavorite,
-} from "../../../feachers/favorites/favoritesTunk";
+} from "../../../features/favorites/favoritesTunk";
 import { TrailerModal } from "../../../shared/ui/Modal/TrailerModal/TrailerModal";
 import { toast } from "react-toastify";
-import { openAuthModal } from "../../../feachers/auth/authSlice";
+import { openAuthModal } from "../../../features/auth/authSlice";
 import defaultImg from "../../../assets/images/default.jpg";
 
 export const RandomMovieCard: React.FC = () => {

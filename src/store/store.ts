@@ -1,8 +1,8 @@
 import { configureStore } from "@reduxjs/toolkit";
-import moviesReducer from "../feachers/movies/moviesSlice";
-import genresReducer from "../feachers/genres/genresSlice";
-import authReducer from "../feachers/auth/authSlice";
-import favoritesReducer from "../feachers/favorites/favoritesSlice";
+import moviesReducer from "../features/movies/moviesSlice";
+import genresReducer from "../features/genres/genresSlice";
+import authReducer from "../features/auth/authSlice";
+import favoritesReducer from "../features/favorites/favoritesSlice";
 
 export const store = configureStore({
   reducer: {

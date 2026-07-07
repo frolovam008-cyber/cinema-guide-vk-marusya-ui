@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import type { AppDispatch, RootState } from "../../store/store";
-import { fetchTop10 } from "../../feachers/movies/moviesThunk";
+import { fetchTop10 } from "../../features/movies/moviesThunk";
 import { useIsUnder1280 } from "../../utils/helpers/isUnder1280";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";

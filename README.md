@@ -19,13 +19,13 @@ A modern single-page movie application built with **React**, **TypeScript**, and
 * Personal profile and favorites
 * Responsive design
 
-## 🛠 Tech Stackтзь
+## 🛠 Tech Stack
 
 * React 19
 * TypeScript
 * Vite
 * Redux Toolkit
-* React Router
+* React Routernpm 
 * Axios
 * React Hook Form
 * Yup & Zod

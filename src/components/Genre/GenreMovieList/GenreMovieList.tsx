@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { useParams, Link } from "react-router-dom";
 import type { AppDispatch, RootState } from "../../../store/store";
-import { fetchMovies } from "../../../feachers/movies/moviesThunk";
+import { fetchMovies } from "../../../features/movies/moviesThunk";
 import { Button } from "../../../shared/ui/Button/Button";
 import { genres } from "../GenresData/GenresData";
 import { useMoviesPerRow } from "../../../hooks/useMoviesPerRow";

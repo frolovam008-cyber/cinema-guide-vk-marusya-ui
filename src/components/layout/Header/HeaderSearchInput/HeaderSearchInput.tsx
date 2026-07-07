@@ -2,12 +2,12 @@ import React, { useEffect, useRef } from "react";
 import type { ChangeEvent } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../../../../store/store";
-import { searchMovies } from "../../../../feachers/movies/moviesThunk";
+import { searchMovies } from "../../../../features/movies/moviesThunk";
 import {
   setSearchQuery,
   clearSearch,
   closeSearchDropdown,
-} from "../../../../feachers/movies/moviesSlice";
+} from "../../../../features/movies/moviesSlice";
 import { useDebounce } from "../../../../hooks/useDebounce";
 import { useOutsideClick } from "../../../../hooks/useOutsideClick";
 import { useNavigate } from "react-router-dom";

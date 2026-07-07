@@ -5,7 +5,7 @@ import type { RootState, AppDispatch } from "../../store/store";
 import { useIsUnder1280 } from "../../utils/helpers/isUnder1280";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
-import { removeFavorite } from "../../feachers/favorites/favoritesTunk";
+import { removeFavorite } from "../../features/favorites/favoritesTunk";
 import { FavoriteCard } from "../Card/FavoriteCard/FavoriteCard";
 
 import "swiper/css";

@@ -5,7 +5,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 
-import { loginUser } from "../../../feachers/auth/authThunk";
+import { loginUser } from "../../../features/auth/authThunk";
 import type { RootState, AppDispatch } from "../../../store/store";
 
 import { Button } from "../../../shared/ui/Button/Button";

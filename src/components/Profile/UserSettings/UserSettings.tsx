@@ -2,7 +2,7 @@ import React from "react";
 import { useDispatch, useSelector } from "react-redux";
 import type { RootState, AppDispatch } from "../../../store/store";
 import { Button } from "../../../shared/ui/Button/Button";
-import { logoutUser } from "../../../feachers/auth/authThunk";
+import { logoutUser } from "../../../features/auth/authThunk";
 import { AuthEnvelopeIcon } from "../../../shared/ui/icons";
 import "./UserSettings.scss";
 
