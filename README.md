@@ -87,7 +87,7 @@ npm run preview
 
 ## 🔗 Live Demo
 
-*Coming soon (Vercel)*
+![Vercel](https://cinema-guide-vk-marusya-ui.vercel.app/)
 
 ---
 
