@@ -73,6 +73,8 @@ npm run preview
 ```
 
 ## 📷 Preview
+![Application Demo Mobile](./docs/demo-mobile.gif)
+![Application Demo Desktop](./docs/demo.gif)
 
 | Home | Genres |
 |------|---------|
@@ -82,12 +84,10 @@ npm run preview
 |------|---------|
 | ![](./docs/movie.jpeg) | ![](./docs/profile.jpeg) |
 
-![Application Demo Desktop](./docs/demo.gif)
-![Application Demo Mobile](./docs/demo-mobile.gif)
 
 ## 🔗 Live Demo
 
-![Vercel](https://cinema-guide-vk-marusya-ui.vercel.app/)
+**Live Application:** https://cinema-guide-vk-marusya-ui.vercel.app/
 
 ---
 
