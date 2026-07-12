@@ -82,7 +82,8 @@ npm run preview
 |------|---------|
 | ![](./docs/movie.jpeg) | ![](./docs/profile.jpeg) |
 
-![Application Demo](./docs/demo.gif)
+![Application Demo Desktop](./docs/demo.gif)
+![Application Demo Mobile](./docs/demo-mobile.gif)
 
 ## 🔗 Live Demo
 
